@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INIZIATI | Hard Rock &amp; Post-Grunge — Santa Catarina</title>
+  <meta name="description" content="Site oficial da banda autoral Iniziati (SC). Hard Rock & Post-Grunge. Ouça Dawn of Angels, confira a agenda de shows e garanta o merch oficial." />
+  <link rel="icon" type="image/png" href="img/symbol.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Ícones (Font Awesome) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= MENU FIXO CENTRALIZADO ================= -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link active">Início</a></li>
+          <li><a href="#banda" class="nav-link">A Banda</a></li>
+          <li><a href="#integrantes" class="nav-link">Integrantes</a></li>
+          <li><a href="#midias" class="nav-link">Mídias</a></li>
+          <li><a href="#agenda" class="nav-link">Agenda</a></li>
+          <li><a href="#merch" class="nav-link">Merch</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= MINI PLAYER FLUTUANTE (TOPO DIREITO) ================= -->
+  <aside class="floating-player" aria-label="Player do single Dawn of Angels">
+    <img src="img/Single.jpg" alt="Capa do single Dawn of Angels" class="player-cover" />
+
+    <div class="player-body">
+      <div class="player-header">
+        <div>
+          <span class="player-tag">Ouça Agora</span>
+          <strong class="player-title">Dawn of Angels</strong>
+        </div>
+        <button type="button" class="player-play-btn" id="playPauseBtn" aria-label="Tocar ou pausar Dawn of Angels">
+          <i class="fa-solid fa-play" id="playPauseIcon"></i>
+        </button>
+      </div>
+
+      <div class="player-controls">
+        <span class="player-time" id="currentTime">0:00</span>
+        <input type="range" id="seekBar" class="player-seek" value="0" min="0" max="100" step="0.1" aria-label="Progresso da música" />
+        <span class="player-time" id="duration">0:00</span>
+      </div>
+    </div>
+
+    <audio id="singleAudio" preload="metadata">
+      <source src="Dawn of Angels.mp3" type="audio/mpeg" />
+      Seu navegador não suporta reprodução de áudio.
+    </audio>
+  </aside>
+
+  <!-- ================= CAPA (HERO TELA CHEIA CENTRALIZADA) ================= -->
+  <section class="hero" id="inicio">
+    <div class="container hero-centered">
+      <span class="hero-tag">Hard Rock &amp; Post-Grunge &bull; Santa Catarina &bull; Est. 2021</span>
+
+      <!-- logo2.png atrás + INZT.png sobreposta em cima do símbolo -->
+      <div class="hero-stage">
+        <img src="img/logo2.png" alt="INIZIATI" class="hero-logo-main" />
+        <img src="img/INZT.png" alt="Banda Iniziati" class="hero-band-overlap" />
+      </div>
+
+      <p class="hero-album-note">
+        Primeiro álbum de estúdio previsto para o <strong>2º semestre de 2027</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= A BANDA ================= -->
+  <section class="section section-alt" id="banda">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">A Banda</h2>
+        <div class="divider"><span>&#10022;</span></div>
+      </div>
+
+      <div class="band-layout">
+        <div class="band-emblem">
+          <img src="img/symbol east2021.png" alt="Iniziati Est. 2021" loading="lazy" />
+        </div>
+
+        <div class="band-bio">
+          <p>
+            Formada em Santa Catarina, em 2021, a <strong>Iniziati</strong> desenvolve um trabalho autoral que transita entre o <strong>Hard Rock</strong> e o <strong>Post-Grunge</strong>, combinando influências e identidade própria.
+          </p>
+          <p>
+            Entre seus lançamentos, destaca-se o single <em>Dawn of Angels</em>. A banda também integrou a turnê catarinense <strong>CANTA SC</strong>, dividindo o palco com artistas e bandas locais, além da banda Iriê.
+          </p>
+          <p>
+            Atualmente, a Iniziati está em processo de gravação de seu primeiro álbum de estúdio, com lançamento previsto para o <strong>segundo semestre de 2027</strong>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INTEGRANTES (2 + 2) ================= -->
+  <section class="section" id="integrantes">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Integrantes</h2>
+        <div class="divider"><span>&#10022;</span></div>
+      </div>
+
+      <div class="members-grid">
+        <div class="member-card">
+          <img src="img/Vinicius.jpeg" alt="Vinicius - Iniziati" loading="lazy" />
+        </div>
+        <div class="member-card">
+          <img src="img/Derlys.jpeg" alt="Derlys - Iniziati" loading="lazy" />
+        </div>
+        <div class="member-card">
+          <img src="img/Raul.jpeg" alt="Raul - Iniziati" loading="lazy" />
+        </div>
+        <div class="member-card">
+          <img src="img/Thiago.jpeg" alt="Thiago - Iniziati" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MÍDIAS (COM ABAS: MÚSICAS | FOTOS | VÍDEOS) ================= -->
+  <section class="section section-alt" id="midias">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Mídias</h2>
+        <div class="divider"><span>&#10022;</span></div>
+      </div>
+
+      <!-- Navegação por Abas -->
+      <div class="tabs-nav" role="tablist">
+        <button class="tab-btn active" data-tab="musicas" role="tab" aria-selected="true">
+          <i class="fa-solid fa-music"></i> Músicas
+        </button>
+        <button class="tab-btn" data-tab="fotos" role="tab" aria-selected="false">
+          <i class="fa-solid fa-camera"></i> Fotos
+        </button>
+        <button class="tab-btn" data-tab="videos" role="tab" aria-selected="false">
+          <i class="fa-brands fa-youtube"></i> Vídeos
+        </button>
+      </div>
+
+      <!-- ABA 1: MÚSICAS -->
+      <div class="tab-panel active" id="tab-musicas">
+        <div class="music-grid">
+          <div class="single-card">
+            <img src="img/Single.jpg" alt="Capa do single Dawn of Angels" class="single-cover" />
+            <div class="single-info">
+              <span class="badge-gold">Single em Destaque</span>
+              <h3>Dawn of Angels</h3>
+              <p>Ouça agora na sua plataforma preferida:</p>
+              <div class="streaming-links">
+                <a href="https://open.spotify.com/intl-pt/artist/6WYo3hvbT0Hyo0whn9ALNr" target="_blank" rel="noopener" class="stream-btn">
+                  <i class="fa-brands fa-spotify"></i> Spotify
+                </a>
+                <a href="https://music.apple.com/br/album/dawn-of-angels/1809283876?i=1809283879" target="_blank" rel="noopener" class="stream-btn">
+                  <i class="fa-brands fa-apple"></i> Apple Music
+                </a>
+                <a href="https://www.deezer.com/br/artist/318700671" target="_blank" rel="noopener" class="stream-btn">
+                  <i class="fa-brands fa-deezer"></i> Deezer
+                </a>
+                <a href="https://www.youtube.com/channel/UCWBHH3tTEC-VYg0HScpTBBw" target="_blank" rel="noopener" class="stream-btn">
+                  <i class="fa-brands fa-youtube"></i> YouTube
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="spotify-embed-wrap">
+            <iframe
+              style="border-radius: 12px;"
+              src="https://open.spotify.com/embed/artist/6WYo3hvbT0Hyo0whn9ALNr?utm_source=generator&theme=0"
+              width="100%"
+              height="380"
+              frameborder="0"
+              allowfullscreen=""
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy"
+              title="Player do Spotify da banda Iniziati">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- ABA 2: FOTOS (6 FOTOS DE SHOWS) -->
+      <div class="tab-panel" id="tab-fotos">
+        <div class="gallery-grid">
+          <button class="gallery-item" data-full="img/show1.png" aria-label="Ampliar foto 1">
+            <img src="img/show1.png" alt="Iniziati ao vivo 1" loading="lazy" />
+          </button>
+          <button class="gallery-item" data-full="img/show2.png" aria-label="Ampliar foto 2">
+            <img src="img/show2.png" alt="Iniziati ao vivo 2" loading="lazy" />
+          </button>
+          <button class="gallery-item" data-full="img/show3.png" aria-label="Ampliar foto 3">
+            <img src="img/show3.png" alt="Iniziati ao vivo 3" loading="lazy" />
+          </button>
+          <button class="gallery-item" data-full="img/show4.png" aria-label="Ampliar foto 4">
+            <img src="img/show4.png" alt="Iniziati ao vivo 4" loading="lazy" />
+          </button>
+          <button class="gallery-item" data-full="img/show5.png" aria-label="Ampliar foto 5">
+            <img src="img/show5.png" alt="Iniziati ao vivo 5" loading="lazy" />
+          </button>
+          <button class="gallery-item" data-full="img/show6.png" aria-label="Ampliar foto 6">
+            <img src="img/show6.png" alt="Iniziati ao vivo 6" loading="lazy" />
+          </button>
+        </div>
+      </div>
+
+      <!-- ABA 3: VÍDEOS -->
+      <div class="tab-panel" id="tab-videos">
+        <div class="video-box">
+          <!-- Quando tiver um vídeo específico, troque ID_DO_VIDEO pelo código do vídeo no YouTube -->
+          <!--
+          <div class="video-responsive">
+            <iframe src="https://www.youtube.com/embed/ID_DO_VIDEO" title="Iniziati no YouTube" frameborder="0" allowfullscreen></iframe>
+          </div>
+          -->
+          <div class="video-channel-cta">
+            <i class="fa-brands fa-youtube yt-big-icon"></i>
+            <h3>Canal Oficial no YouTube</h3>
+            <p>Acompanhe videoclipes, registros ao vivo e bastidores da gravação do álbum.</p>
+            <a href="https://www.youtube.com/channel/UCWBHH3tTEC-VYg0HScpTBBw" target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fa-brands fa-youtube"></i> Acessar Canal Oficial
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AGENDA ================= -->
+  <section class="section" id="agenda">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Agenda de Shows</h2>
+        <div class="divider"><span>&#10022;</span></div>
+      </div>
+
+      <div class="agenda-list" id="agendaList"></div>
+    </div>
+  </section>
+
+  <!-- ================= MERCHANDISING ================= -->
+  <section class="section section-alt" id="merch">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Merch Oficial</h2>
+        <div class="divider"><span>&#10022;</span></div>
+        <p class="section-lead">Escolha o modelo e o tamanho para fazer o pedido direto pelo WhatsApp.</p>
+      </div>
+
+      <div class="merch-grid">
+        <!-- Camiseta 1 -->
+        <article class="merch-card" data-product="Camiseta Iniziati Red" data-price="R$ 60,00 + frete">
+          <div class="merch-img-stage">
+            <img src="img/Camisa1.png" alt="Camiseta Iniziati Red" loading="lazy" />
+          </div>
+          <div class="merch-body">
+            <h3>Iniziati Red</h3>
+            <p class="merch-price">R$ 60,00 <span>+ frete</span></p>
+            <div class="size-selector" aria-label="Escolha o tamanho">
+              <button type="button" class="size-btn">P</button>
+              <button type="button" class="size-btn active">M</button>
+              <button type="button" class="size-btn">G</button>
+              <button type="button" class="size-btn">GG</button>
+              <button type="button" class="size-btn">XG</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-buy">
+              <i class="fa-brands fa-whatsapp"></i> Pedir no WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Camiseta 2 -->
+        <article class="merch-card" data-product="Camiseta Iniziati Gold" data-price="R$ 60,00 + frete">
+          <div class="merch-img-stage">
+            <img src="img/Camisa2.png" alt="Camiseta Iniziati Gold" loading="lazy" />
+          </div>
+          <div class="merch-body">
+            <h3>Iniziati Gold</h3>
+            <p class="merch-price">R$ 60,00 <span>+ frete</span></p>
+            <div class="size-selector" aria-label="Escolha o tamanho">
+              <button type="button" class="size-btn">P</button>
+              <button type="button" class="size-btn active">M</button>
+              <button type="button" class="size-btn">G</button>
+              <button type="button" class="size-btn">GG</button>
+              <button type="button" class="size-btn">XG</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-buy">
+              <i class="fa-brands fa-whatsapp"></i> Pedir no WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Camiseta 3 -->
+        <article class="merch-card" data-product="Camiseta Iniziati Gray" data-price="R$ 60,00 + frete">
+          <div class="merch-img-stage">
+            <img src="img/Camisa3.png" alt="Camiseta Iniziati Gray" loading="lazy" />
+          </div>
+          <div class="merch-body">
+            <h3>Iniziati Gray</h3>
+            <p class="merch-price">R$ 60,00 <span>+ frete</span></p>
+            <div class="size-selector" aria-label="Escolha o tamanho">
+              <button type="button" class="size-btn">P</button>
+              <button type="button" class="size-btn active">M</button>
+              <button type="button" class="size-btn">G</button>
+              <button type="button" class="size-btn">GG</button>
+              <button type="button" class="size-btn">XG</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-buy">
+              <i class="fa-brands fa-whatsapp"></i> Pedir no WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Camiseta 4 -->
+        <article class="merch-card" data-product="Camiseta Dawn of Angels" data-price="R$ 60,00 + frete">
+          <div class="merch-img-stage">
+            <img src="img/Camisa4.png" alt="Camiseta Dawn of Angels" loading="lazy" />
+          </div>
+          <div class="merch-body">
+            <h3>Dawn of Angels</h3>
+            <p class="merch-price">R$ 60,00 <span>+ frete</span></p>
+            <div class="size-selector" aria-label="Escolha o tamanho">
+              <button type="button" class="size-btn">P</button>
+              <button type="button" class="size-btn active">M</button>
+              <button type="button" class="size-btn">G</button>
+              <button type="button" class="size-btn">GG</button>
+              <button type="button" class="size-btn">XG</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-buy">
+              <i class="fa-brands fa-whatsapp"></i> Pedir no WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Copo Reutilizável -->
+        <article class="merch-card" data-product="Copo Reutilizável Iniziati" data-price="R$ 10,00">
+          <div class="merch-img-stage">
+            <img src="img/Copo.png" alt="Copo Reutilizável Iniziati" loading="lazy" />
+          </div>
+          <div class="merch-body">
+            <h3>Copo Reutilizável</h3>
+            <p class="merch-price">R$ 10,00</p>
+            <p class="merch-note">Modelo exclusivo com logo e monograma da banda.</p>
+            <button type="button" class="btn btn-primary btn-buy">
+              <i class="fa-brands fa-whatsapp"></i> Pedir no WhatsApp
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Barra de Pagamento via Pix -->
+      <div class="pix-box">
+        <div>
+          <span class="pix-label"><i class="fa-solid fa-qrcode"></i> Pagamento via Pix</span>
+          <p class="pix-key" id="pixKey">iniziatiband@gmail.com</p>
+        </div>
+        <button type="button" class="btn btn-outline" id="copyPixBtn">
+          <i class="fa-regular fa-copy"></i> Copiar Chave Pix
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTATO / RODAPÉ ================= -->
+  <footer class="footer" id="contato">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Contato &amp; Booking</h2>
+        <div class="divider"><span>&#10022;</span></div>
+      </div>
+
+      <div class="contact-grid">
+        <a href="https://wa.me/5549999720962" target="_blank" rel="noopener" class="contact-card">
+          <i class="fa-brands fa-whatsapp contact-icon"></i>
+          <h3>WhatsApp</h3>
+          <p>(49) 99972-0962</p>
+        </a>
+
+        <a href="mailto:iniziatiband@gmail.com" class="contact-card">
+          <svg class="contact-svg-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+          </svg>
+          <h3>Gmail</h3>
+          <p>iniziatiband@gmail.com</p>
+        </a>
+
+        <a href="https://instagram.com/iniziatiband" target="_blank" rel="noopener" class="contact-card">
+          <i class="fa-brands fa-instagram contact-icon"></i>
+          <h3>Instagram</h3>
+          <p>@iniziatiband</p>
+        </a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://open.spotify.com/intl-pt/artist/6WYo3hvbT0Hyo0whn9ALNr" target="_blank" rel="noopener" aria-label="Spotify" title="Spotify">
+          <i class="fa-brands fa-spotify"></i>
+        </a>
+        <a href="https://www.deezer.com/br/artist/318700671" target="_blank" rel="noopener" aria-label="Deezer" title="Deezer">
+          <i class="fa-brands fa-deezer"></i>
+        </a>
+        <a href="https://music.apple.com/br/album/dawn-of-angels/1809283876?i=1809283879" target="_blank" rel="noopener" aria-label="Apple Music" title="Apple Music">
+          <i class="fa-brands fa-apple"></i>
+        </a>
+        <a href="https://www.youtube.com/channel/UCWBHH3tTEC-VYg0HScpTBBw" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <a href="https://instagram.com/iniziatiband" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/5549999720962" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="mailto:iniziatiband@gmail.com" aria-label="Gmail" title="Gmail">
+          <svg class="social-svg-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-brand">
+        <img src="img/symbol.png" alt="Monograma Iniziati" class="footer-symbol" loading="lazy" />
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> INIZIATI &bull; Santa Catarina, Brasil. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox das Fotos -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar imagem">&times;</button>
+    <img src="" alt="Foto ampliada da banda Iniziati" id="lightboxImg" />
+  </div>
+
+  <!-- Aviso flutuante (Toast) -->
+  <div class="toast" id="toast">Chave Pix copiada!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
